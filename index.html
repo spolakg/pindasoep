@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surinaamse Pindasoep met Kip — Online Booklet | Origineel & 2,3 Liter</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+tailwind.config={theme:{extend:{fontFamily:{display:['Fraunces','serif'],body:['"Plus Jakarta Sans"','sans-serif']},colors:{cream:'#FFF8EC',paper:'#FFFCF5',cacao:'#3B2314',peanut:'#C46A1B',peanutdark:'#8A3B12',leaf:'#4C7A34',chili:'#C0392B'}}}}
+</script>
+<style>
+*{-webkit-tap-highlight-color:transparent}
+body{background:#EADFC8;background-image:radial-gradient(#d9c29a 1px,transparent 1px);background-size:22px 22px}
+.book-page{background:#FFFCF5;border:1px solid #EAD9BE;box-shadow:0 20px 45px rgba(59,35,20,.14), inset 0 0 0 1px #fff;border-radius:28px;position:relative;overflow:hidden}
+.book-page:before{content:"";position:absolute;left:0;top:0;bottom:0;width:10px;background:linear-gradient(90deg,#8A3B12,#C46A1B,#E8A85C)}
+.page-num{position:absolute;right:18px;bottom:14px;font-size:11px;letter-spacing:.18em;font-weight:800;color:#B99B6B}
+.reveal{opacity:0;transform:translateY(22px);transition:all .7s ease}
+.reveal.visible{opacity:1;transform:none}
+.ing-row{transition:all .3s}
+.ing-row.checked{opacity:.55}
+.ing-row.checked .ing-name{text-decoration:line-through}
+.ing-row.changed{border-color:#F0B26A!important;background:#FFF3D6!important}
+input[type=range]{accent-color:#C46A1B}
+.step-card{transition:all .3s}
+.step-card.active{border-color:#C46A1B!important;box-shadow:0 16px 35px rgba(196,106,27,.22);transform:scale(1.01)}
+.step-card.done{background:#EFF7E8!important;border-color:#8AB17A!important}
+.step-card.done .step-title{text-decoration:line-through}
+.check-custom{width:24px;height:24px;border-radius:7px;border:2px solid #D9B98A;display:grid;place-items:center;flex-shrink:0;background:#fff}
+input:checked + .check-custom{background:#4C7A34;border-color:#4C7A34;color:#fff}
+.timer-ring{transform:rotate(-90deg);transform-origin:center}
+.version-card.active{border-color:#8A3B12!important;background:#FFF0D6!important;box-shadow:0 14px 30px rgba(138,59,18,.18)}
+.preset.active{background:#3B2314!important;color:#fff!important}
+@media print{header,#progressBar,.no-print{display:none!important}body{background:#fff}.book-page{box-shadow:none;break-inside:avoid;margin-bottom:20px}}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-thumb{background:#C46A1B;border-radius:20px}::-webkit-scrollbar-track{background:#FFF3D6}
+</style>
+</head>
+<body class="font-body text-[#3B2314]">
+<div id="progressBar" class="fixed top-0 left-0 h-[4px] bg-[#C0392B] z-[60] w-0"></div>
+
+<header class="sticky top-0 z-50 bg-[#FFF8EC]/95 backdrop-blur border-b border-[#EAD9BE]">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+    <a href="#cover" class="flex items-center gap-3">
+      <div class="w-11 h-11 rounded-2xl bg-[#8A3B12] text-white grid place-items-center font-display font-black text-xl shadow">P</div>
+      <div class="leading-tight"><p class="font-display font-black text-[17px] md:text-lg">Pindasoep <span class="text-[#C46A1B]">Booklet</span></p><p class="text-[11px] tracking-[.18em] font-bold text-[#9A7A52]">SURINAAMS • MET KIP • 2,3 L EDITIE</p></div>
+    </a>
+    <nav class="hidden md:flex gap-5 text-sm font-bold">
+      <a href="#ingredienten" class="hover:text-[#C46A1B]">Ingrediënten</a>
+      <a href="#bereiding" class="hover:text-[#C46A1B]">Bereiding</a>
+      <a href="#rekenen" class="hover:text-[#C46A1B]">2,3 Liter</a>
+      <a href="#serveren" class="hover:text-[#C46A1B]">Serveren</a>
+    </nav>
+    <div class="flex gap-2">
+      <button onclick="copyList()" id="copyTopBtn" class="no-print hidden sm:block px-3 py-2 rounded-full bg-white border border-[#EAD9BE] text-xs font-extrabold">📋 Boodschappen</button>
+      <button onclick="window.print()" class="no-print px-4 py-2 rounded-full bg-[#3B2314] text-white text-xs font-extrabold shadow">🖨️ Print booklet</button>
+    </div>
+  </div>
+</header>
+
+<main class="max-w-6xl mx-auto px-3 sm:px-4 pb-20">
+
+<!-- COVER -->
+<section id="cover" class="book-page mt-5 p-5 sm:p-8 md:p-10 reveal">
+  <span class="page-num">PAGINA 01 • COVER</span>
+  <div class="grid md:grid-cols-2 gap-8 items-center pl-2 md:pl-4">
+    <div>
+      <div class="flex flex-wrap gap-2 mb-4">
+        <span class="px-3 py-1 rounded-full bg-[#FFE9C2] text-[#8A3B12] text-[11px] font-extrabold tracking-widest">ONLINE BOOKLET</span>
+        <span class="px-3 py-1 rounded-full bg-[#4C7A34] text-white text-[11px] font-extrabold tracking-widest">INCLUSIEF 2,3 LITER VERSIE</span>
+      </div>
+      <h1 class="font-display font-black leading-[.95] text-[42px] sm:text-6xl md:text-[64px]">Surinaamse<br><span class="text-[#C46A1B]">Pindasoep</span><br><span class="text-[28px] sm:text-4xl">met Kip</span></h1>
+      <p class="mt-4 text-[15px] md:text-base leading-relaxed text-[#6B4A2F]">Romige, hartige en licht pittige soep met kip, lontai, soepgroente en pindasambel. Serveer warm met rijst — precies zoals thuis.</p>
+
+      <div class="grid grid-cols-3 gap-2 mt-6 text-center">
+        <div class="bg-white border border-[#F0DDBE] rounded-2xl p-3"><p class="font-display font-black text-xl">40<span class="text-sm"> min</span></p><p class="text-[10px] tracking-widest font-bold text-[#9A7A52]">KOOKTIJD</p></div>
+        <div class="bg-[#3B2314] text-white rounded-2xl p-3"><p class="font-display font-black text-xl">2,3 L</p><p class="text-[10px] tracking-widest font-bold text-[#E8C99A]">FAMILIEPAN</p></div>
+        <div class="bg-white border border-[#F0DDBE] rounded-2xl p-3"><p class="font-display font-black text-xl">+28%</p><p class="text-[10px] tracking-widest font-bold text-[#9A7A52]">MEER SOEP</p></div>
+      </div>
+
+      <div class="flex flex-wrap gap-3 mt-6 no-print">
+        <a href="#bereiding" class="px-6 py-3.5 rounded-full bg-[#C0392B] text-white font-extrabold text-sm shadow-lg shadow-red-900/20">▶ Start met koken</a>
+        <button onclick="setVersion('familie',2.3)" class="px-6 py-3.5 rounded-full bg-[#8A3B12] text-white font-extrabold text-sm shadow">Ik maak 2,3 liter →</button>
+      </div>
+      <p class="mt-4 text-xs font-semibold text-[#9A7A52]">✓ Volledig recept &nbsp;•&nbsp; ✓ Aangepaste hoeveelheden &nbsp;•&nbsp; ✓ Kooktimers &nbsp;•&nbsp; ✓ Afvinklijst</p>
+    </div>
+
+    <div class="relative">
+      <div class="rounded-[28px] overflow-hidden border-[6px] border-white shadow-2xl rotate-1">
+        <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?q=80&w=1200&auto=format&fit=crop" class="w-full h-[320px] md:h-[440px] object-cover" alt="Kom soep">
+        <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-5 pt-16 text-white"><p class="font-display font-bold text-lg leading-tight">Warm, romig & vol smaak</p><p class="text-xs opacity-90">Met rijst erbij • Medium pittig</p></div>
+      </div>
+      <div class="absolute -left-3 -top-3 bg-white rounded-2xl shadow-xl px-4 py-3 border"><p class="text-[10px] font-extrabold tracking-widest text-[#C46A1B]">ORIGINEEL</p><p class="font-display font-black">1,8 liter water</p></div>
+      <div class="absolute -right-2 top-1/3 bg-[#FFE9C2] rounded-2xl shadow-xl px-4 py-3 border border-[#F0B26A] rotate-3"><p class="text-[10px] font-extrabold tracking-widest">AANGEPAST</p><p class="font-display font-black text-[#8A3B12]">2,3 L = 8 blokjes</p></div>
+      <div class="flex gap-2 mt-4">
+        <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=600&auto=format&fit=crop" class="w-1/3 h-20 object-cover rounded-2xl border-2 border-white shadow" alt="Specerijen">
+        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=600&auto=format&fit=crop" class="w-1/3 h-20 object-cover rounded-2xl border-2 border-white shadow" alt="Rijst">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?q=80&w=600&auto=format&fit=crop" class="w-1/3 h-20 object-cover rounded-2xl border-2 border-white shadow" alt="Soeppan">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INHOUD -->
+<section class="book-page mt-5 p-5 sm:p-8 reveal">
+  <span class="page-num">PAGINA 02 • INHOUD</span>
+  <div class="pl-2 md:pl-4">
+    <p class="text-xs font-extrabold tracking-[.2em] text-[#C46A1B]">IN DIT BOOKLET</p>
+    <h2 class="font-display font-black text-3xl mt-1">Wat ga je koken?</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 mt-5">
+      <a href="#ingredienten" class="bg-white border rounded-2xl p-4 hover:shadow-lg transition"><p class="font-display font-black text-3xl text-[#F0B26A]">01</p><p class="font-extrabold mt-1">Ingrediënten</p><p class="text-xs text-[#8A6D4B] mt-1">Origineel én voor 2,3 liter, met afvinklijst.</p></a>
+      <a href="#benodigdheden" class="bg-white border rounded-2xl p-4 hover:shadow-lg transition"><p class="font-display font-black text-3xl text-[#F0B26A]">02</p><p class="font-extrabold mt-1">Benodigdheden</p><p class="text-xs text-[#8A6D4B] mt-1">Grote pot, rode kom & ricecooker.</p></a>
+      <a href="#bereiding" class="bg-white border rounded-2xl p-4 hover:shadow-lg transition"><p class="font-display font-black text-3xl text-[#F0B26A]">03</p><p class="font-extrabold mt-1">Bereiding in 6 stappen</p><p class="text-xs text-[#8A6D4B] mt-1">Met timers voor 30 & 10 minuten.</p></a>
+      <a href="#rekenen" class="bg-[#3B2314] text-white rounded-2xl p-4 hover:shadow-lg transition"><p class="font-display font-black text-3xl text-[#F0B26A]">04</p><p class="font-extrabold mt-1">Van 1,8 → 2,3 liter</p><p class="text-xs text-[#E8DCC8] mt-1">De +28% berekening uitgelegd.</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- VERSIE KIEZER -->
+<section id="versie" class="book-page mt-5 p-5 sm:p-8 reveal">
+  <span class="page-num">PAGINA 03 • KIES JE PAN</span>
+  <div class="pl-2 md:pl-4">
+    <div class="flex flex-wrap items-end justify-between gap-3">
+      <div><p class="text-xs font-extrabold tracking-[.2em] text-[#C46A1B]">STAP 0 — KIES EERST</p><h2 class="font-display font-black text-3xl mt-1">Hoeveel water gebruik je?</h2><p class="text-sm text-[#7A5A3A] mt-1">Alle hoeveelheden hieronder passen zich automatisch aan.</p></div>
+      <div class="bg-[#FFF3D6] border border-[#F0B26A] rounded-full px-4 py-2 text-sm font-extrabold">Nu actief: <span id="activeLabel" class="text-[#8A3B12]">Familiepan 2,3 liter</span></div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-3 mt-5 no-print">
+      <button onclick="setVersion('origineel',1.8)" data-version="origineel" class="version-card text-left bg-white border-2 border-[#EAD9BE] rounded-3xl p-5">
+        <p class="text-2xl">🥣</p><p class="font-display font-black text-xl mt-2">Origineel</p><p class="font-extrabold text-[#C46A1B]">1,8 liter water</p><p class="text-xs text-[#7A5A3A] mt-2 leading-relaxed">6 bouillonblokjes • 1 klein pak pindakaas<br>Het basisrecept zoals bedoeld.</p>
+      </button>
+      <button onclick="setVersion('familie',2.3)" data-version="familie" class="version-card active text-left bg-white border-2 border-[#EAD9BE] rounded-3xl p-5 relative">
+        <span class="absolute right-4 top-4 bg-[#C0392B] text-white text-[10px] font-extrabold px-2 py-1 rounded-full">AANBEVOLEN</span>
+        <p class="text-2xl">👨‍👩‍👧‍👦</p><p class="font-display font-black text-xl mt-2">Familiepan</p><p class="font-extrabold text-[#C46A1B]">2,3 liter water</p><p class="text-xs text-[#7A5A3A] mt-2 leading-relaxed">8 bouillonblokjes • +28% pindakaas<br>Zelfde smaak, grotere pan.</p>
+      </button>
+      <button onclick="setVersion('custom',parseFloat(document.getElementById('volSlider').value))" data-version="custom" class="version-card text-left bg-white border-2 border-[#EAD9BE] rounded-3xl p-5">
+        <p class="text-2xl">⚖️</p><p class="font-display font-black text-xl mt-2">Zelf schalen</p><p class="font-extrabold text-[#C46A1B]">Kies zelf: 1,2 – 3,6 L</p><p class="text-xs text-[#7A5A3A] mt-2 leading-relaxed">Schuif hieronder en zie direct wat je nodig hebt.</p>
+      </button>
+    </div>
+
+    <div id="customPanel" class="hidden mt-4 bg-white border border-[#F0DDBE] rounded-3xl p-5 no-print">
+      <div class="flex justify-between font-extrabold text-sm"><span>Hoeveel water?</span><span><span id="volDisplay">2,3</span> liter • factor <span id="factorDisplay">1,28×</span></span></div>
+      <input id="volSlider" type="range" min="1.2" max="3.6" step="0.1" value="2.3" class="w-full mt-3" oninput="if(currentMode==='custom') setVersion('custom',parseFloat(this.value)); else {this.value=2.3}">
+      <div class="flex justify-between text-[11px] font-bold text-[#9A7A52]"><span>1,2 L</span><span>1,8 L origineel</span><span>2,3 L</span><span>3,6 L</span></div>
+      <p class="text-xs mt-3 bg-[#EFF7E8] border border-[#CDE6BE] rounded-xl px-3 py-2 font-semibold">💡 Kip blijft altijd dezelfde hoeveelheid. Bouillon & pindakaas schalen mee met het water.</p>
+    </div>
+  </div>
+</section>
+
+<!-- INGREDIENTEN -->
+<section id="ingredienten" class="book-page mt-5 p-5 sm:p-8 reveal">
+  <span class="page-num">PAGINA 04 • INGREDIËNTEN</span>
+  <div class="pl-2 md:pl-4 grid lg:grid-cols-[1fr_320px] gap-6">
+    <div>
+      <p class="text-xs font-extrabold tracking-[.2em] text-[#C46A1B]">MISE EN PLACE</p>
+      <h2 class="font-display font-black text-3xl mt-1">Ingrediënten</h2>
+      <p class="text-sm text-[#7A5A3A]">Vink af wat je klaar hebt staan. <span class="font-bold text-[#8A3B12]">Geel gemarkeerd = aangepast voor jouw pan.</span></p>
+
+      <div class="mt-4 space-y-2" id="ingList">
+        <!-- row -->
+        <label class="ing-row flex gap-3 items-start bg-white border border-[#EFE0C6] rounded-2xl p-3.5 cursor-pointer" data-key="water"><input type="checkbox" class="ing-check sr-only" onchange="toggleIng(this)"><span class="check-custom text-transparent">✓</span><span class="flex-1"><span class="ing-name font-extrabold block">Water</span><span class="text-xs text-[#8A6D4B]">Voor de soepbasis</span></span><span class="qty text-right font-display font-black text-[#8A3B12]">2,3 liter</span></label>
+
+        <label class="ing-row flex gap-3 items-start bg-white border border-[#EFE0C6] rounded-2xl p-3.5 cursor-pointer" data-key="kip"><input type="checkbox" class="ing-check sr-only" onchange="toggleIng(this)"><span class="check-custom text-transparent">✓</span><span class="flex-1"><span class="ing-name font-extrabold block">Kip</span><span class="text-xs text-[#8A6D4B]">Ontdooid & gewassen met azijn</span></span><span class="qty text-right font-display font-black text-[#8A3B12]">Zelfde hoeveelheid</span></label>
+
+        <label class="ing-row flex gap-3 items-start bg-white border border-[#EFE0C6] rounded-2xl p-3.5 cursor-pointer" data-key="bouillon"><input type="checkbox" class="ing-check sr-only" onchange="toggleIng(this)"><span class="check-custom text-transparent">✓</span><span class="flex-1"><span class="ing-name font-extrabold block">Bouillonblokjes</span><span class="text-xs text-[#8A6D4B]">Geeft de hartige basis</span></span><span class="qty text-right font-display font-black text-[#8A3B12]">8 blokjes</span></label>
+
+        <label class="ing-row flex gap-3 items-start bg-white border border-[#EFE0C6] rounded-2xl p-3.5 cursor-pointer" data-key="lontai"><input type="checkbox" class="ing-check sr-only" onchange="toggleIng(this)"><span class="check-custom text-transparent">✓</span><span class="flex-1"><span class="ing-name font-extrabold block">Lontai <span class="font-semibold text-[#7A5A3A]">(lange bonen)</span></span><span class="text-xs text-[#8A6D4B]">In stukken gesneden</span></span><span class="qty text-right font-display font-black text-[#8A3B12]">Iets meer</span></label>
+
+        <label class="ing-row flex gap-3 items-start bg-white border border-[#EFE0C6] rounded-2xl p-3.5 cursor-pointer" data-key="soepgroente"><input type="checkbox" class="ing-check sr-only" onchange="toggleIng(this)"><span class="check-custom text-transparent">✓</span><span class="flex-1"><span class="ing-name font-extrabold block">Soepgroente — takjes</span><span class="text-xs text-[#C0392B] font-bold">⚠ Alleen takjes, geen bladeren!</span></span><span class="qty text-right font-display font-black text-[#8A3B12]">Iets meer</span></label>
+
+        <label class="ing-row flex gap-3 items-start bg-white border border-[#EFE0C6] rounded-2xl p-3.5 cursor-pointer" data-key="uien"><input type="checkbox" class="ing-check sr-only" onchange="toggleIng(this)"><span class="check-custom text-transparent">✓</span><span class="flex-1"><span class="ing-name font-extrabold block">Uien</span><span class="text-xs text-[#8A6D4B]">Gesneden, pas na 30 min toevoegen</span></span><span class="qty text-right font-display font-black text-[#8A3B12]">+ 1 à 2 extra</span></label>
+
+        <label class="ing-row flex gap-3 items-start bg-white border border-[#EFE0C6] rounded-2xl p-3.5 cursor-pointer" data-key="adjie"><input type="checkbox" class="ing-check sr-only" onchange="toggleIng(this)"><span class="check-custom text-transparent">✓</span><span class="flex-1"><span class="ing-name font-extrabold block">Adjie peper</span><span class="text-xs text-[#8A6D4B]">Naar smaak — pittig!</span></span><span class="qty text-right font-display font-black text-[#8A3B12]">Naar smaak</span></label>
+
+        <label class="ing-row flex gap-3 items-start bg-white border border-[#EFE0C6] rounded-2xl p-3.5 cursor-pointer" data-key="wittepeper"><input type="checkbox" class="ing-check sr-only" onchange="toggleIng(this)"><span class="check-custom text-transparent">✓</span><span class="flex-1"><span class="ing-name font-extrabold block">Witte peper</span><span class="text-xs text-[#8A6D4B]">Naar smaak</span></span><span class="qty text-right font-display font-black text-[#8A3B12]">Naar smaak</span></label>
+
+        <label class="ing-row flex gap-3 items-start bg-[#FFF7E6] border-2 border-[#F0B26A] rounded-2xl p-3.5 cursor-pointer" data-key="pinda"><input type="checkbox" class="ing-check sr-only" onchange="toggleIng(this)"><span class="check-custom text-transparent">✓</span><span class="flex-1"><span class="ing-name font-extrabold block">Pindasambel / Pindakaas <span class="bg-[#C0392B] text-white text-[10px] px-2 py-0.5 rounded-full ml-1">STER</span></span><span class="text-xs text-[#8A6D4B]">Klein pak, medium pittig • Eerst oplossen!</span></span><span class="qty text-right font-display font-black text-[#8A3B12]">1 pak + 28% extra</span></label>
+
+        <label class="ing-row flex gap-3 items-start bg-white border border-[#EFE0C6] rounded-2xl p-3.5 cursor-pointer" data-key="rijst"><input type="checkbox" class="ing-check sr-only" onchange="toggleIng(this)"><span class="check-custom text-transparent">✓</span><span class="flex-1"><span class="ing-name font-extrabold block">Rijst</span><span class="text-xs text-[#8A6D4B]">Voor erbij serveren</span></span><span class="qty text-right font-display font-black text-[#8A3B12]">Naar behoefte</span></label>
+      </div>
+    </div>
+
+    <aside class="space-y-4">
+      <div class="bg-[#3B2314] text-white rounded-3xl p-5">
+        <p class="text-[11px] tracking-[.2em] font-extrabold text-[#F0B26A]">JOUW VERSIE</p>
+        <p id="summaryTitle" class="font-display font-black text-2xl mt-1">Familiepan — 2,3 liter</p>
+        <p id="summaryText" class="text-sm text-[#E8DCC8] mt-2 leading-relaxed">8 bouillonblokjes, iets meer groente & ui, en ca. 28% extra pindakaas. Kip blijft gelijk.</p>
+        <div class="mt-4"><div class="flex justify-between text-xs font-bold"><span>Mise en place</span><span id="miseText">0 / 10 klaar</span></div><div class="h-3 bg-white/20 rounded-full mt-2 overflow-hidden"><div id="miseBar" class="h-full bg-[#7AC74F] rounded-full transition-all" style="width:0%"></div></div></div>
+        <div class="grid grid-cols-2 gap-2 mt-4 no-print">
+          <button onclick="copyList()" class="py-2.5 rounded-xl bg-white text-[#3B2314] text-xs font-extrabold">Kopieer lijst</button>
+          <button onclick="resetChecks()" class="py-2.5 rounded-xl bg-white/15 text-xs font-extrabold">Reset vinkjes</button>
+        </div>
+        <p id="copyFeedback" class="text-xs font-bold text-[#A8E08A] mt-2 h-4"></p>
+      </div>
+
+      <div id="benodigdheden" class="bg-white border border-[#EFE0C6] rounded-3xl p-5">
+        <p class="font-display font-black text-lg">🧰 Benodigdheden</p>
+        <ul class="mt-3 space-y-3 text-sm">
+          <li class="flex gap-3"><span class="w-9 h-9 rounded-xl bg-[#FFF0D6] grid place-items-center">🍲</span><span><b>Grote kookpot</b><br><span class="text-xs text-[#8A6D4B]">Voor 1,8 of 2,3 liter soep</span></span></li>
+          <li class="flex gap-3"><span class="w-9 h-9 rounded-xl bg-red-100 grid place-items-center">🔴</span><span><b>Kleine rode pot / kom</b><br><span class="text-xs text-[#8A6D4B]">Om de pindasaus in op te lossen</span></span></li>
+          <li class="flex gap-3"><span class="w-9 h-9 rounded-xl bg-[#EFF7E8] grid place-items-center">🍚</span><span><b>Ricecooker of aparte pan</b><br><span class="text-xs text-[#8A6D4B]">Voor de rijst erbij</span></span></li>
+          <li class="flex gap-3"><span class="w-9 h-9 rounded-xl bg-[#FFF0D6] grid place-items-center">🥄</span><span><b>Soeplepel</b><br><span class="text-xs text-[#8A6D4B]">Om hete soep over de pindakaas te scheppen</span></span></li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?q=80&w=800&auto=format&fit=crop" class="w-full h-36 object-cover rounded-3xl border-4 border-white shadow" alt="Koken">
+    </aside>
+  </div>
+</section>
+
+<!-- BEREIDING + TIMER -->
+<section id="bereiding" class="book-page mt-5 p-5 sm:p-8 reveal">
+  <span class="page-num">PAGINA 05 • BEREIDING</span>
+  <div class="pl-2 md:pl-4">
+    <div class="flex flex-wrap justify-between gap-3 items-end">
+      <div><p class="text-xs font-extrabold tracking-[.2em] text-[#C46A1B]">STAP VOOR STAP</p><h2 class="font-display font-black text-3xl mt-1">Bereidingswijze</h2><p class="text-sm text-[#7A5A3A]">Volg de 6 stappen. Klik op <b>Volgende</b> in de kookmodus of vink stappen af.</p></div>
+      <div class="flex gap-2 no-print"><button onclick="prevStep()" class="px-4 py-2 rounded-full bg-white border font-extrabold text-sm">← Vorige</button><button onclick="nextStep()" class="px-5 py-2 rounded-full bg-[#3B2314] text-white font-extrabold text-sm">Volgende stap →</button></div>
+    </div>
+    <div class="mt-3 flex items-center gap-3"><div class="flex-1 h-3 bg-[#F3E3C3] rounded-full overflow-hidden"><div id="cookBar" class="h-full bg-[#C46A1B] transition-all" style="width:16%"></div></div><span id="cookText" class="text-xs font-extrabold">Stap 1 van 6</span></div>
+
+    <div class="grid lg:grid-cols-[1fr_300px] gap-5 mt-5">
+      <div class="space-y-3" id="steps">
+        <article class="step-card active bg-white border-2 border-[#EFE0C6] rounded-3xl p-5" data-step="0"><div class="flex gap-4"><span class="w-11 h-11 shrink-0 rounded-full bg-[#C46A1B] text-white grid place-items-center font-display font-black">1</span><div class="flex-1"><h3 class="step-title font-display font-black text-xl">Water koken</h3><p class="text-sm text-[#6B4A2F] mt-1 leading-relaxed">Zet een grote pot met <b id="dynWater1">2,3 liter</b> water op het vuur en breng het water aan de kook.</p><button onclick="toggleDone(this)" class="done-btn no-print mt-3 px-4 py-1.5 rounded-full bg-[#EFF7E8] border border-[#BFE0A8] text-xs font-extrabold">✓ Markeer als klaar</button></div><span class="text-xs font-extrabold bg-[#FFF3D6] px-2 py-1 rounded-full h-fit">⏱ tot kookpunt</span></div></article>
+
+        <article class="step-card bg-white border-2 border-[#EFE0C6] rounded-3xl p-5" data-step="1"><div class="flex gap-4"><span class="w-11 h-11 shrink-0 rounded-full bg-[#8A3B12] text-white grid place-items-center font-display font-black">2</span><div class="flex-1"><h3 class="step-title font-display font-black text-xl">Kip koken — 30 minuten</h3><p class="text-sm text-[#6B4A2F] mt-1 leading-relaxed">Was de kip eerst met een beetje <b>azijn</b>. Doe de kip in het kokende water. Voeg toe: <b id="dynBouillon">8 bouillonblokjes</b>, <b>lontai</b> en <b>takjes soepgroente (geen bladeren)</b>. Laat ongeveer <b>30 minuten</b> koken.</p><div class="flex flex-wrap gap-2 mt-3 no-print"><button onclick="setTimer(30);startTimer()" class="px-4 py-1.5 rounded-full bg-[#3B2314] text-white text-xs font-extrabold">▶ Start 30 min timer</button><button onclick="toggleDone(this)" class="done-btn px-4 py-1.5 rounded-full bg-[#EFF7E8] border border-[#BFE0A8] text-xs font-extrabold">✓ Klaar</button></div></div></div></article>
+
+        <article class="step-card bg-white border-2 border-[#EFE0C6] rounded-3xl p-5" data-step="2"><div class="flex gap-4"><span class="w-11 h-11 shrink-0 rounded-full bg-[#4C7A34] text-white grid place-items-center font-display font-black">3</span><div class="flex-1"><h3 class="step-title font-display font-black text-xl">Rijst bereiden</h3><p class="text-sm text-[#6B4A2F] mt-1 leading-relaxed">Zet ondertussen de rijst op in de <b>ricecooker</b> of in een aparte pan, zodat alles tegelijk klaar is.</p><button onclick="toggleDone(this)" class="done-btn no-print mt-3 px-4 py-1.5 rounded-full bg-[#EFF7E8] border border-[#BFE0A8] text-xs font-extrabold">✓ Markeer als klaar</button></div><span class="text-xs font-extrabold bg-[#EFF7E8] px-2 py-1 rounded-full h-fit">🍚 ondertussen</span></div></article>
+
+        <article class="step-card bg-white border-2 border-[#EFE0C6] rounded-3xl p-5" data-step="3"><div class="flex gap-4"><span class="w-11 h-11 shrink-0 rounded-full bg-[#C0392B] text-white grid place-items-center font-display font-black">4</span><div class="flex-1"><h3 class="step-title font-display font-black text-xl">Kruiden toevoegen — 10 minuten</h3><p class="text-sm text-[#6B4A2F] mt-1 leading-relaxed">Voeg na 30 minuten de <b>gesneden uien</b>, <b>adjie peper</b> en <b>witte peper</b> toe. Laat nog ongeveer <b>10 minuten</b> zachtjes koken.</p><div class="flex flex-wrap gap-2 mt-3 no-print"><button onclick="setTimer(10);startTimer()" class="px-4 py-1.5 rounded-full bg-[#C0392B] text-white text-xs font-extrabold">▶ Start 10 min timer</button><button onclick="toggleDone(this)" class="done-btn px-4 py-1.5 rounded-full bg-[#EFF7E8] border border-[#BFE0A8] text-xs font-extrabold">✓ Klaar</button></div></div></div></article>
+
+        <article class="step-card bg-[#FFF7E6] border-2 border-[#F0B26A] rounded-3xl p-5" data-step="4"><div class="flex gap-4"><span class="w-11 h-11 shrink-0 rounded-full bg-[#E67E22] text-white grid place-items-center font-display font-black">5</span><div class="flex-1"><h3 class="step-title font-display font-black text-xl">Pindasaus maken ⭐ Het geheim</h3><ol class="text-sm text-[#6B4A2F] mt-1 leading-relaxed list-decimal ml-4 space-y-1"><li>Doe de pindasambel / pindakaas in de aparte <b>rode pot of kom</b>.</li><li>Schep met een soeplepel wat <b>hete soep</b> uit de grote pot erbij.</li><li>Meng goed tot de pindakaas <b>helemaal oplost</b> — geen klontjes!</li><li>Giet het mengsel terug in de grote pot.</li></ol><p class="text-xs font-bold bg-white border rounded-xl px-3 py-2 mt-3">⚠ Doe pindakaas nooit direct in de pan — dan krijg je klontjes en brandt het sneller aan.</p><button onclick="toggleDone(this)" class="done-btn no-print mt-3 px-4 py-1.5 rounded-full bg-[#EFF7E8] border border-[#BFE0A8] text-xs font-extrabold">✓ Markeer als klaar</button></div></div></article>
+
+        <article class="step-card bg-white border-2 border-[#EFE0C6] rounded-3xl p-5" data-step="5"><div class="flex gap-4"><span class="w-11 h-11 shrink-0 rounded-full bg-[#3B2314] text-white grid place-items-center font-display font-black">6</span><div class="flex-1"><h3 class="step-title font-display font-black text-xl">Afronden & proeven</h3><p class="text-sm text-[#6B4A2F] mt-1 leading-relaxed">Zet het vuur <b>laag</b>. Voeg op het einde eventueel nog extra pindasaus toe naar smaak. Laat nog een paar minuten zachtjes sudderen. <b>Proef altijd</b> voordat je extra zout of bouillon toevoegt.</p><div class="flex flex-wrap gap-2 mt-3 no-print"><button onclick="setTimer(3);startTimer()" class="px-4 py-1.5 rounded-full bg-[#3B2314] text-white text-xs font-extrabold">▶ 3 min sudderen</button><button onclick="toggleDone(this)" class="done-btn px-4 py-1.5 rounded-full bg-[#EFF7E8] border border-[#BFE0A8] text-xs font-extrabold">✓ Klaar — serveren!</button></div></div></div></article>
+      </div>
+
+      <!-- TIMER -->
+      <aside class="no-print">
+        <div class="sticky top-24 bg-[#3B2314] text-white rounded-3xl p-5 shadow-xl">
+          <p class="text-[11px] tracking-[.2em] font-extrabold text-[#F0B26A]">⏱ KOOKTIMER</p>
+          <div class="relative w-[150px] h-[150px] mx-auto my-4">
+            <svg class="w-full h-full" viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" fill="none" stroke="#5A3A22" stroke-width="9"/><circle id="timerCircle" class="timer-ring" cx="60" cy="60" r="54" fill="none" stroke="#F0B26A" stroke-width="9" stroke-linecap="round" stroke-dasharray="339.3" stroke-dashoffset="0"/></svg>
+            <div class="absolute inset-0 grid place-items-center text-center"><div><p id="timeDisplay" class="font-display font-black text-3xl">30:00</p><p id="timerLabel" class="text-[11px] font-bold text-[#E8C99A]">Kip koken</p></div></div>
+          </div>
+          <div class="grid grid-cols-3 gap-2">
+            <button onclick="setTimer(30)" data-min="30" class="preset active py-2 rounded-xl bg-white/15 text-xs font-extrabold">30 min<br><span class="font-medium opacity-80">kip</span></button>
+            <button onclick="setTimer(10)" data-min="10" class="preset py-2 rounded-xl bg-white/15 text-xs font-extrabold">10 min<br><span class="font-medium opacity-80">kruiden</span></button>
+            <button onclick="setTimer(3)" data-min="3" class="preset py-2 rounded-xl bg-white/15 text-xs font-extrabold">3 min<br><span class="font-medium opacity-80">sudderen</span></button>
+          </div>
+          <div class="grid grid-cols-3 gap-2 mt-3">
+            <button id="startBtn" onclick="toggleTimer()" class="py-2.5 rounded-xl bg-[#C0392B] font-extrabold text-sm">▶ Start</button>
+            <button onclick="addMinute()" class="py-2.5 rounded-xl bg-white/15 font-extrabold text-sm">+1 min</button>
+            <button onclick="resetTimer()" class="py-2.5 rounded-xl bg-white text-[#3B2314] font-extrabold text-sm">Reset</button>
+          </div>
+          <p id="timerMsg" class="text-center text-xs font-bold text-[#A8E08A] mt-3 h-5"></p>
+        </div>
+        <div class="bg-[#FFF3D6] border border-[#F0B26A] rounded-3xl p-4 mt-4 text-sm"><p class="font-extrabold">👩🏾‍🍳 Tip van de kok</p><p class="text-xs leading-relaxed mt-1 text-[#6B4A2F]">Voeg de pindasaus <b>geleidelijk</b> toe en proef tussendoor. Je kunt er altijd bij doen, eruit halen kan niet.</p></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- REKENEN 2.3L -->
+<section id="rekenen" class="book-page mt-5 p-5 sm:p-8 reveal">
+  <span class="page-num">PAGINA 06 • 2,3 LITER</span>
+  <div class="pl-2 md:pl-4">
+    <p class="text-xs font-extrabold tracking-[.2em] text-[#C46A1B]">DE BEREKENING</p>
+    <h2 class="font-display font-black text-3xl mt-1">Van 1,8 naar 2,3 liter — zo reken je het om</h2>
+    <div class="flex flex-wrap items-center gap-3 mt-5">
+      <div class="bg-white border rounded-2xl px-5 py-3 text-center"><p class="text-[10px] font-extrabold tracking-widest text-[#9A7A52]">NIEUW</p><p class="font-display font-black text-2xl">2,3 L</p></div><span class="font-black text-xl">÷</span>
+      <div class="bg-white border rounded-2xl px-5 py-3 text-center"><p class="text-[10px] font-extrabold tracking-widest text-[#9A7A52]">ORIGINEEL</p><p class="font-display font-black text-2xl">1,8 L</p></div><span class="font-black text-xl">=</span>
+      <div class="bg-[#3B2314] text-white rounded-2xl px-5 py-3 text-center"><p class="text-[10px] font-extrabold tracking-widest text-[#F0B26A]">FACTOR</p><p class="font-display font-black text-2xl">1,28×</p></div>
+      <div class="bg-[#C0392B] text-white rounded-2xl px-5 py-3 text-center"><p class="text-[10px] font-extrabold tracking-widest">DUS</p><p class="font-display font-black text-2xl">+28% meer</p></div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-4 mt-6">
+      <div class="bg-white border rounded-3xl p-5">
+        <p class="font-extrabold mb-4">📊 Vergelijking in beeld</p>
+        <div class="space-y-4 text-sm font-bold">
+          <div><div class="flex justify-between"><span>Water</span><span>1,8 L → 2,3 L</span></div><div class="h-4 bg-[#F3E3C3] rounded-full mt-1 flex overflow-hidden"><div class="bg-[#8A3B12]" style="width:78%"></div><div class="bg-[#F0B26A]" style="width:22%"></div></div></div>
+          <div><div class="flex justify-between"><span>Bouillonblokjes</span><span>6 → 8 blokjes</span></div><div class="h-4 bg-[#F3E3C3] rounded-full mt-1 flex overflow-hidden"><div class="bg-[#8A3B12]" style="width:75%"></div><div class="bg-[#F0B26A]" style="width:25%"></div></div><p class="text-[11px] text-[#9A7A52] mt-1">6 × 1,28 = 7,7 → afronden naar 8</p></div>
+          <div><div class="flex justify-between"><span>Pindakaas</span><span>1 pak → 1 pak + 28%</span></div><div class="h-4 bg-[#F3E3C3] rounded-full mt-1 flex overflow-hidden"><div class="bg-[#8A3B12]" style="width:78%"></div><div class="bg-[#F0B26A]" style="width:22%"></div></div></div>
+          <div><div class="flex justify-between"><span>Kip</span><span class="text-[#4C7A34]">Blijft gelijk ✓</span></div><div class="h-4 bg-[#EFF7E8] rounded-full mt-1"><div class="h-full bg-[#4C7A34] rounded-full" style="width:100%"></div></div></div>
+        </div>
+      </div>
+      <div class="overflow-hidden rounded-3xl border bg-white">
+        <table class="w-full text-sm">
+          <thead><tr class="bg-[#3B2314] text-white text-left"><th class="p-3">Ingrediënt</th><th class="p-3">1,8 L</th><th class="p-3 bg-[#8A3B12]">2,3 L ✓</th></tr></thead>
+          <tbody class="divide-y">
+            <tr><td class="p-3 font-bold">Water</td><td class="p-3">1,8 liter</td><td class="p-3 font-extrabold text-[#8A3B12]">2,3 liter</td></tr>
+            <tr><td class="p-3 font-bold">Bouillonblokjes</td><td class="p-3">6</td><td class="p-3 font-extrabold text-[#8A3B12]">8 blokjes</td></tr>
+            <tr><td class="p-3 font-bold">Kip</td><td class="p-3">Naar keuze</td><td class="p-3 font-extrabold text-[#4C7A34]">Dezelfde hoeveelheid</td></tr>
+            <tr><td class="p-3 font-bold">Lontai & soepgroente</td><td class="p-3">Naar keuze</td><td class="p-3 font-extrabold">Iets meer indien gewenst</td></tr>
+            <tr><td class="p-3 font-bold">Uien</td><td class="p-3">Gesneden</td><td class="p-3 font-extrabold">1 à 2 extra indien nodig</td></tr>
+            <tr><td class="p-3 font-bold">Witte peper & adjie</td><td class="p-3">Naar smaak</td><td class="p-3 font-extrabold">Naar smaak</td></tr>
+            <tr><td class="p-3 font-bold">Pindakaas</td><td class="p-3">1 klein pak</td><td class="p-3 font-extrabold text-[#8A3B12]">+ ca. 28% extra</td></tr>
+            <tr><td class="p-3 font-bold">Kooktijd</td><td class="p-3">30 + 10 min</td><td class="p-3 font-extrabold text-[#4C7A34]">Blijft hetzelfde ✓</td></tr>
+          </tbody>
+        </table>
+        <p class="p-4 text-xs bg-[#FFF3D6] font-semibold leading-relaxed">✅ <b>Advies:</b> Begin met 8 bouillonblokjes, gebruik voldoende pindakaas voor smaak & dikte, voeg de pindasaus geleidelijk toe en proef vóór je extra zout of bouillon toevoegt.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVEREN + SMAAK -->
+<section id="serveren" class="book-page mt-5 p-5 sm:p-8 reveal">
+  <span class="page-num">PAGINA 07 • SERVEREN</span>
+  <div class="pl-2 md:pl-4 grid lg:grid-cols-2 gap-6">
+    <div>
+      <p class="text-xs font-extrabold tracking-[.2em] text-[#C46A1B]">AAN TAFEL</p>
+      <h2 class="font-display font-black text-3xl mt-1">Serveren</h2>
+      <p class="text-[15px] leading-relaxed mt-3 text-[#5A3D24]">Serveer de pindasoep <b>warm met rijst erbij</b>. Schep de rijst in een diep bord of kom, lepel de romige soep erover en leg een mooi stuk kip bovenop.</p>
+      <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=1000&auto=format&fit=crop" class="w-full h-52 object-cover rounded-3xl border-4 border-white shadow-lg mt-4" alt="Rijst serveren">
+      <div class="grid grid-cols-3 gap-2 mt-4 text-center text-xs font-extrabold">
+        <div class="bg-white border rounded-2xl p-3">🔥<br>Warm serveren</div>
+        <div class="bg-white border rounded-2xl p-3">🍚<br>Rijst erbij</div>
+        <div class="bg-white border rounded-2xl p-3">🌶️<br>Extra adjie op tafel</div>
+      </div>
+
+      <div class="mt-5 space-y-2">
+        <button onclick="toggleFaq(this)" class="w-full text-left bg-white border rounded-2xl p-4 font-extrabold text-sm flex justify-between">Waarom pindakaas eerst oplossen? <span>+</span></button><div class="faq hidden bg-[#FFF3D6] rounded-2xl p-4 text-sm leading-relaxed">Zo voorkom je klontjes en krijg je een gladde, romige soep. Meng met hete soep in de rode kom tot alles vloeibaar is, giet dan pas terug.</div>
+        <button onclick="toggleFaq(this)" class="w-full text-left bg-white border rounded-2xl p-4 font-extrabold text-sm flex justify-between">Waarom geen bladeren van de soepgroente? <span>+</span></button><div class="faq hidden bg-[#FFF3D6] rounded-2xl p-4 text-sm leading-relaxed">Alleen de takjes geven smaak zonder dat de soep bitter of te groen wordt. Dat staat expliciet in het familierecept.</div>
+        <button onclick="toggleFaq(this)" class="w-full text-left bg-white border rounded-2xl p-4 font-extrabold text-sm flex justify-between">Soep te dun of te dik? <span>+</span></button><div class="faq hidden bg-[#FFF3D6] rounded-2xl p-4 text-sm leading-relaxed"><b>Te dun:</b> los extra pindakaas op en voeg toe. <b>Te dik:</b> scheutje heet water erbij. Altijd op laag vuur en blijven roeren.</div>
+      </div>
+    </div>
+
+    <div class="bg-[#FFF7E6] border-2 border-[#F0DDBE] rounded-3xl p-5 no-print">
+      <p class="font-display font-black text-xl">🎛️ Proef & Pas Aan — Smaakbalans</p>
+      <p class="text-xs text-[#8A6D4B] mt-1">Schuif naar jouw smaak en krijg direct advies.</p>
+      <div class="space-y-5 mt-5">
+        <div><div class="flex justify-between text-sm font-extrabold"><span>🌶️ Pittig (adjie)</span><span id="pittigVal">50%</span></div><input id="pittig" type="range" min="0" max="100" value="50" class="w-full" oninput="updateTaste()"><div class="flex justify-between text-[10px] font-bold text-[#9A7A52]"><span>Mild</span><span>Medium</span><span>Heet</span></div></div>
+        <div><div class="flex justify-between text-sm font-extrabold"><span>🥜 Romig (pinda)</span><span id="romigVal">65%</span></div><input id="romig" type="range" min="0" max="100" value="65" class="w-full" oninput="updateTaste()"><div class="flex justify-between text-[10px] font-bold text-[#9A7A52]"><span>Licht</span><span>Romig</span><span>Dik & vol</span></div></div>
+        <div><div class="flex justify-between text-sm font-extrabold"><span>🧂 Hartig (bouillon)</span><span id="zoutVal">55%</span></div><input id="zout" type="range" min="0" max="100" value="55" class="w-full" oninput="updateTaste()"><div class="flex justify-between text-[10px] font-bold text-[#9A7A52]"><span>Zacht</span><span>Gebalanceerd</span><span>Krachtig</span></div></div>
+      </div>
+      <div id="tasteAdvice" class="bg-white border rounded-2xl p-4 mt-5 text-sm leading-relaxed font-semibold"></div>
+      <button onclick="setVersion('familie',2.3);document.getElementById('ingredienten').scrollIntoView({behavior:'smooth'})" class="w-full mt-4 py-3 rounded-full bg-[#3B2314] text-white font-extrabold text-sm">✓ Gebruik dit voor mijn 2,3 liter pan</button>
+    </div>
+  </div>
+</section>
+
+<!-- LAATSTE PAGINA -->
+<section class="book-page mt-5 p-6 sm:p-10 text-center reveal">
+  <span class="page-num">PAGINA 08 • EINDE</span>
+  <div class="pl-2">
+    <p class="text-4xl">🥜🍲</p>
+    <h2 class="font-display font-black text-3xl md:text-4xl mt-3">Njang switi! <span class="text-[#C46A1B]">Eet smakelijk!</span></h2>
+    <p class="text-sm text-[#7A5A3A] max-w-lg mx-auto mt-3 leading-relaxed">Je Surinaamse pindasoep met kip is klaar. Bewaar dit booklet, vink de volgende keer opnieuw af en maak gerust de grote familiepan van 2,3 liter.</p>
+    <div class="flex flex-wrap justify-center gap-3 mt-6 no-print">
+      <a href="#cover" class="px-6 py-3 rounded-full bg-white border font-extrabold text-sm">↑ Terug naar cover</a>
+      <button onclick="window.print()" class="px-6 py-3 rounded-full bg-[#C0392B] text-white font-extrabold text-sm shadow">Print dit booklet</button>
+      <button onclick="resetAll()" class="px-6 py-3 rounded-full bg-[#3B2314] text-white font-extrabold text-sm">Opnieuw beginnen</button>
+    </div>
+    <p class="text-[11px] tracking-[.2em] font-bold text-[#B99B6B] mt-8">SURINAAMSE PINDASOEP MET KIP • ORIGINEEL 1,8 L • AANGEPAST 2,3 L • +28%</p>
+  </div>
+</section>
+
+<p class="text-center text-xs font-bold text-[#8A6D4B] mt-6">Gemaakt als online booklet • Alle stappen, ingrediënten & de 2,3-liter aanpassing uit het familierecept zijn opgenomen.</p>
+</main>
+
+<script>
+let currentMode='familie', currentVol=2.3, activeStep=0;
+const fmt=n=>n.toFixed(1).replace('.',',');
+
+const maps={
+ origineel:{water:'1,8 liter',kip:'1 portie kipdelen',bouillon:'6 blokjes',lontai:'1 bos, in stukken',soepgroente:'Enkele takjes',uien:'Ca. 2 uien, gesneden',adjie:'Naar smaak',wittepeper:'Naar smaak',pinda:'1 klein pak',rijst:'Naar behoefte',changed:[]},
+ familie:{water:'2,3 liter',kip:'Zelfde hoeveelheid',bouillon:'8 blokjes',lontai:'Iets meer',soepgroente:'Iets meer takjes',uien:'+ 1 à 2 extra',adjie:'Naar smaak',wittepeper:'Naar smaak',pinda:'1 pak + 28% extra',rijst:'Naar behoefte',changed:['water','bouillon','lontai','soepgroente','uien','pinda']}
+};
+function customMap(v){
+ const f=v/1.8, bouillon=Math.round(6*f), extra=Math.round((f-1)*100), uien=Math.max(1,Math.round(2*f));
+ return {water:fmt(v)+' liter',kip:'Zelfde hoeveelheid',bouillon:bouillon+' blokjes',lontai:f>1.15?'Iets meer dan 1 bos':'1 bos, in stukken',soepgroente:f>1.15?'Iets meer takjes':'Enkele takjes',uien:'Ca. '+uien+' uien',adjie:'Naar smaak',wittepeper:'Naar smaak',pinda:extra<=5?'1 klein pak':'1 pak + '+extra+'% extra',rijst:'Naar behoefte',changed:['water','bouillon','pinda','uien']}
+}
+function setVersion(mode,vol){
+ currentMode=mode; currentVol=vol;
+ document.querySelectorAll('.version-card').forEach(c=>c.classList.toggle('active',c.dataset.version===mode));
+ document.getElementById('customPanel').classList.toggle('hidden',mode!=='custom');
+ if(mode==='custom'){document.getElementById('volSlider').value=vol; document.getElementById('volDisplay').textContent=fmt(vol); document.getElementById('factorDisplay').textContent=fmt(vol/1.8)+'×';}
+ const data=mode==='custom'?customMap(vol):maps[mode];
+ document.querySelectorAll('.ing-row').forEach(row=>{
+   const k=row.dataset.key; row.querySelector('.qty').textContent=data[k];
+   row.classList.toggle('changed',data.changed.includes(k));
+ });
+ const label=mode==='origineel'?'Origineel 1,8 liter':mode==='familie'?'Familiepan 2,3 liter':'Zelf: '+fmt(vol)+' liter';
+ document.getElementById('activeLabel').textContent=label;
+ document.getElementById('summaryTitle').textContent=label+(mode==='familie'?' — aanbevolen':'');
+ document.getElementById('summaryText').textContent=mode==='origineel'?'6 bouillonblokjes en 1 klein pak pindakaas (medium pittig). Het basisrecept.':mode==='familie'?'8 bouillonblokjes, iets meer groente & ui, en ca. 28% extra pindakaas. Kip blijft gelijk. Kooktijd blijft 30 + 10 min.':'Factor '+fmt(vol/1.8)+'× t.o.v. origineel: '+data.bouillon+', '+data.pinda.toLowerCase()+'. Kip blijft altijd gelijk — proef en pas aan.';
+ document.getElementById('dynWater1').textContent=data.water;
+ document.getElementById('dynBouillon').textContent=data.bouillon;
+ if(mode!=='origineel') document.getElementById('versie').scrollIntoView({behavior:'smooth',block:'center'});
+}
+function toggleIng(cb){cb.closest('.ing-row').classList.toggle('checked',cb.checked);updateMise()}
+function updateMise(){const all=document.querySelectorAll('.ing-check'),done=[...all].filter(c=>c.checked).length;document.getElementById('miseBar').style.width=(done/all.length*100)+'%';document.getElementById('miseText').textContent=done+' / '+all.length+' klaar'}
+function resetChecks(){document.querySelectorAll('.ing-check').forEach(c=>{c.checked=false;c.closest('.ing-row').classList.remove('checked')});updateMise()}
+function getListText(){let lines=['Surinaamse Pindasoep met Kip — '+document.getElementById('activeLabel').textContent,''];document.querySelectorAll('.ing-row').forEach(r=>lines.push('• '+r.querySelector('.ing-name').textContent.trim()+': '+r.querySelector('.qty').textContent));lines.push('','Benodigdheden: grote kookpot, kleine rode pot/kom, ricecooker of pan voor rijst.');return lines.join('\n')}
+function copyList(){navigator.clipboard?.writeText(getListText());const f=document.getElementById('copyFeedback');f.textContent='✓ Boodschappenlijst gekopieerd!';const b=document.getElementById('copyTopBtn');if(b)b.textContent='✓ Gekopieerd!';setTimeout(()=>{f.textContent='';if(b)b.textContent='📋 Boodschappen'},2200)}
+
+// Steps
+function setActiveStep(i){activeStep=Math.max(0,Math.min(5,i));document.querySelectorAll('.step-card').forEach((c,idx)=>c.classList.toggle('active',idx===activeStep));document.getElementById('cookBar').style.width=((activeStep+1)/6*100)+'%';document.getElementById('cookText').textContent='Stap '+(activeStep+1)+' van 6';document.querySelectorAll('.step-card')[activeStep].scrollIntoView({behavior:'smooth',block:'center'})}
+function nextStep(){setActiveStep(activeStep+1)} function prevStep(){setActiveStep(activeStep-1)}
+function toggleDone(btn){const card=btn.closest('.step-card');card.classList.toggle('done');btn.textContent=card.classList.contains('done')?'↩ Toch nog bezig':'✓ Markeer als klaar';const done=document.querySelectorAll('.step-card.done').length;document.getElementById('cookText').textContent=done+' van 6 stappen klaar';document.getElementById('cookBar').style.width=Math.max((activeStep+1)/6*100,done/6*100)+'%'}
+
+// Timer
+let duration=1800,remaining=1800,interval=null,running=false;
+const CIRC=339.3;
+function setTimer(min){duration=min*60;remaining=duration;clearInterval(interval);running=false;document.getElementById('startBtn').textContent='▶ Start';document.querySelectorAll('.preset').forEach(p=>p.classList.toggle('active',+p.dataset.min===min));document.getElementById('timerLabel').textContent=min===30?'Kip koken':min===10?'Kruiden meekoken':'Zachtjes sudderen';updateTimerDisplay();document.getElementById('timerMsg').textContent=''}
+function updateTimerDisplay(){const m=Math.floor(remaining/60),s=remaining%60;document.getElementById('timeDisplay').textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');document.getElementById('timerCircle').style.strokeDashoffset=CIRC*(1-remaining/duration)}
+function startTimer(){if(running)return;running=true;document.getElementById('startBtn').textContent='⏸ Pauze';interval=setInterval(()=>{remaining--;updateTimerDisplay();if(remaining<=0){clearInterval(interval);running=false;document.getElementById('startBtn').textContent='▶ Start';document.getElementById('timerMsg').textContent='🔔 Tijd is om! Ga naar de volgende stap.';beep();setActiveStep(activeStep+1)}},1000)}
+function toggleTimer(){running?(clearInterval(interval),running=false,document.getElementById('startBtn').textContent='▶ Verder'):startTimer()}
+function resetTimer(){clearInterval(interval);running=false;remaining=duration;document.getElementById('startBtn').textContent='▶ Start';document.getElementById('timerMsg').textContent='';updateTimerDisplay()}
+function addMinute(){duration+=60;remaining+=60;updateTimerDisplay()}
+function beep(){try{const ctx=new (window.AudioContext||window.webkitAudioContext)();[0,.25,.5].forEach(t=>{const o=ctx.createOscillator(),g=ctx.createGain();o.connect(g);g.connect(ctx.destination);o.frequency.value=880;g.gain.value=.15;o.start(ctx.currentTime+t);o.stop(ctx.currentTime+t+.18)})}catch(e){}}
+
+// Taste
+function updateTaste(){
+ const p=+document.getElementById('pittig').value,r=+document.getElementById('romig').value,z=+document.getElementById('zout').value;
+ document.getElementById('pittigVal').textContent=p+'%';document.getElementById('romigVal').textContent=r+'%';document.getElementById('zoutVal').textContent=z+'%';
+ let adv=[];
+ adv.push(p<35?'🌶️ <b>Mild:</b> laat de adjie heel meekoken en haal hem er voor het serveren uit.':p>70?'🌶️ <b>Pittig:</b> snijd de adjie fijn mee (pas op: medium pindasambel is al pittig).':'🌶️ <b>Medium:</b> kook de adjie mee zoals in het recept — precies goed voor de meeste eters.');
+ adv.push(r<40?'🥜 <b>Licht romig:</b> gebruik iets minder dan 1 pak, je soep blijft dunner.':r>75?'🥜 <b>Dik & vol:</b> voeg op het einde extra opgeloste pindasaus toe tot de soep mooi bindt.':'🥜 <b>Romig:</b> 1 klein pak + jouw extra percentage geeft de klassieke dikte.');
+ adv.push(z>75?'🧂 <b>Krachtig:</b> begin toch met 8 blokjes (bij 2,3 L) en proef — extra kan altijd, eruit niet.':'🧂 <b>Gebalanceerd:</b> proef na de pindasaus, voeg pas daarna eventueel zout/bouillon toe.');
+ document.getElementById('tasteAdvice').innerHTML=adv.join('<br><br>');
+}
+function toggleFaq(btn){const el=btn.nextElementSibling;el.classList.toggle('hidden');btn.querySelector('span').textContent=el.classList.contains('hidden')?'+':'−'}
+function resetAll(){resetChecks();document.querySelectorAll('.step-card').forEach(c=>c.classList.remove('done'));setActiveStep(0);setTimer(30);setVersion('familie',2.3);window.scrollTo({top:0,behavior:'smooth'})}
+
+// Scroll & reveal
+window.addEventListener('scroll',()=>{const h=document.documentElement;const pct=h.scrollTop/(h.scrollHeight-h.clientHeight)*100;document.getElementById('progressBar').style.width=pct+'%'});
+const obs=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('visible')),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+
+setVersion('familie',2.3); setTimer(30); updateTaste(); updateTimerDisplay();
+document.getElementById('versie').scrollIntoView=()=>{}; // prevent auto scroll on load override safeguard
+window.scrollTo(0,0);
+</script>
+</body>
+</html>
